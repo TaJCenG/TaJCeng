@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working as freelancer<br>Started learning Generative AI<br>Transitioned to Java Development by leveraging QA expertise to understand application <br>functionalities and identify potential vulnerabilities. 
+I'm currently working as freelancer<br>Generative AI<br>Transitioned to Java Development by leveraging QA expertise to understand application <br>functionalities and identify potential vulnerabilities. 
 
 
 ## 🌐 Socials:
